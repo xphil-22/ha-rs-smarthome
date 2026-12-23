@@ -5,6 +5,7 @@ Unofficial Home Assistant integration for Wi-Fi smart plugs that are controlled 
 several brand names, e.g. **McPower Comfort**, **Expertan** and **LUNVON**.
 
 [![hacs][hacs-badge]][hacs-url]
+[![GitHub release](https://img.shields.io/github/v/release/xphil-22/ha-rs-smarthome)](https://github.com/xphil-22/ha-rs-smarthome/releases)
 
 > [!WARNING]
 > This is a reverse-engineered, unofficial integration. It talks to the vendor's cloud
@@ -24,11 +25,16 @@ Home Assistant 2026.9.
 
 ## Installation
 
-### HACS (custom repository)
+### HACS (recommended)
 
-1. HACS → ⋮ → **Custom repositories**
-2. Repository: `https://github.com/xphil-22/ha-rs-smarthome`, category: **Integration**
-3. Install **RS SmartHome** and restart Home Assistant
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=xphil-22&repository=ha-rs-smarthome&category=integration)
+
+1. In HACS, search for **RS SmartHome** and open it
+2. Download it and restart Home Assistant
+
+If it does not show up in the search (for example if HACS has not refreshed its catalog yet), add it as a
+custom repository instead: HACS → ⋮ → **Custom repositories** → `https://github.com/xphil-22/ha-rs-smarthome`,
+category **Integration**, then continue with step 2.
 
 ### Manual
 
@@ -85,8 +91,7 @@ public Android app and publishes a complete, working integration.
 Inoffizielle Home-Assistant-Integration für WLAN-Steckdosen, die mit der App
 **RS-SmartHome** gesteuert werden (u. a. **McPower Comfort**, **Expertan**, **LUNVON**).
 
-1. In HACS unter **Benutzerdefinierte Repositories** `https://github.com/xphil-22/ha-rs-smarthome`
-   als **Integration** hinzufügen, installieren und HA neu starten
+1. In HACS nach **RS SmartHome** suchen, herunterladen und HA neu starten
    (oder `custom_components/rs_smarthome` manuell nach `<config>/custom_components/` kopieren).
 2. **Einstellungen → Geräte & Dienste → Integration hinzufügen → RS SmartHome**
 3. Mit E-Mail und Passwort des RS-SmartHome-App-Kontos anmelden.
@@ -100,5 +105,5 @@ Jede Steckdose erscheint als Schalter. Die Steuerung läuft über die Cloud des 
 
 MIT, see [LICENSE](LICENSE). Not affiliated with RisingSun, McPower, Expertan or LUNVON.
 
-[hacs-badge]: https://img.shields.io/badge/HACS-Custom-41BDF5.svg
-[hacs-url]: https://hacs.xyz/docs/faq/custom_repositories/
+[hacs-badge]: https://img.shields.io/badge/HACS-Default-41BDF5.svg
+[hacs-url]: https://hacs.xyz/
